@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /server/
+Clean-param: feedback /
+
+Sitemap: https://d20hero.ru/sitemap.xml

@@ -1,0 +1,2 @@
+function h(p,a){function s(n){const o=p.map(r=>r[n]);o.push(n?"When rolling two ten-sided dice, read a double zero as 100.":"Если бросаете две десятигранные кости и на обеих выпал ноль, результат равен 100.");const c=a.map(([r,t,$],i)=>{const e=i?a[i-1][0]+1:1;return[e===r?String(r):n?`${e}–${r}`:`${e} – ${r}`,n?$:t]}),u=[...o,...c.map(([r,t])=>`${r} — ${t}`)].join(`
+`);return{paragraphs:o,rows:c,description:u}}return{ru:s(0),en:s(1)}}export{h as d};
